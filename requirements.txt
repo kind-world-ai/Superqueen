@@ -1,0 +1,31 @@
+# SuperQueen AI - Python Dependencies
+
+# Claude Agent SDK
+anthropic>=0.18.0
+
+# Messaging Platforms
+twilio>=8.0.0
+python-telegram-bot>=20.0
+
+# Location & Mapping
+mapbox>=0.18.1
+geopy>=2.4.0
+
+# Safety APIs
+requests>=2.31.0
+
+# Payment & Commerce
+stripe>=7.0.0
+
+# Database & Storage
+redis>=5.0.0
+python-dotenv>=1.0.0
+
+# Web Framework (for webhooks)
+fastapi>=0.109.0
+uvicorn>=0.27.0
+pydantic>=2.0.0
+
+# Utilities
+python-dateutil>=2.8.2
+phonenumbers>=8.13.0
